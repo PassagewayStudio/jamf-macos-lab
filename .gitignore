@@ -1,0 +1,26 @@
+# Secrets and credentials
+.env
+.env.*
+*.secret
+secrets/
+api-credentials*
+*.key
+*.pem
+*.p12
+*.cer
+*.csr
+
+Unredacted evidence (only redacted screenshots go in docs/screenshots/)
+docs/screenshots/raw
+raw/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# macOS and editor junk
+.DS_Store
+.AppleDouble
+.vscode
+.vscode/
+.idea/
